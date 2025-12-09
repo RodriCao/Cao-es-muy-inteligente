@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cao es muy inteligente</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Cao es muy inteligente</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Ingeniería ganadera, mantenimiento industrial y soluciones tecnológicas</h2>
+    <p>Construcción de infraestructuras, soldadura, calderería y desarrollo de nuevas tecnologías.</p>
+    <a class="btn" href="#contacto">Solicitar presupuesto</a>
+</section>
+
+<section id="quienes">
+    <h2>Quiénes somos</h2>
+    <p>Somos una empresa dedicada a ofrecer soluciones avanzadas para el sector ganadero, uniendo experiencia, innovación y eficiencia.</p>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+
+    <div class="card">
+        <h3>Construcción y montaje de infraestructuras ganaderas</h3>
+        <p>Diseño, fabricación y montaje de estructuras, naves, comederos y sistemas completos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Mantenimiento de maquinaria ganadera</h3>
+        <p>Especializados en soldadura y calderería. Reparación, refuerzo y mantenimiento preventivo.</p>
+    </div>
+
+    <div class="card">
+        <h3>Departamento de I+D</h3>
+        <p>Desarrollo de prototipos, automatización y tecnologías adaptadas al entorno ganadero.</p>
+    </div>
+</section>
+
+<section id="noticias">
+    <h2>Noticias relevantes</h2>
+    <p>Aquí podrás publicar información actualizada sobre avances, proyectos, innovación y más.</p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Escríbenos para solicitar un presupuesto o resolver cualquier duda.</p>
+</section>
+
+<footer>
+    <p>© 2025 Cao es muy inteligente - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
